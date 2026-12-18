@@ -1,7 +1,7 @@
 class Corvid < Formula
   desc "General-purpose programming language for AI-native software"
   homepage "https://github.com/Micrurus-Ai/Corvid-lang"
-  version "0.2.4"
+  version "0.2.6-beta.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   # NOTE: sha256 placeholders below are filled in automatically by the
@@ -11,18 +11,18 @@ class Corvid < Formula
   on_macos do
     on_arm do
       url "https://github.com/Micrurus-Ai/Corvid-lang/releases/download/v#{version}/corvid-aarch64-apple-darwin.tar.gz"
-      sha256 "a13dfb4ffbeec839ebb1b2234f968cb45039ac1e2f8274cc778bab574890b3d9"
+      sha256 "56625a8ebc4b5c9016d1d20a53860788fcd133a66a6ef48f40003c971319c461"
     end
     on_intel do
       url "https://github.com/Micrurus-Ai/Corvid-lang/releases/download/v#{version}/corvid-x86_64-apple-darwin.tar.gz"
-      sha256 "4b603a3069c7fc383ba71341217e2c385e65b1199e1e2d974e497f6bf5626a27"
+      sha256 "1ec7d0e4f29cf5ec19ecb6e793064cfab1ccb9217d53dd146a6d6db78c085c20"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Micrurus-Ai/Corvid-lang/releases/download/v#{version}/corvid-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d308e183c42805d0f61e624fc007c35d18ff04258ca725fc65f50f21ca077293"
+      sha256 "da89f8987905e34553c7a36cf69b23bb4a3e78d0bd3ba829247ec64cd3596ae4"
     end
   end
 
